@@ -5,15 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ad4b5ff7-7d26-4c1d-8cfc-3eb9a637706e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ToDoApp/docker-compose.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ToDoApp/database.py" beforeDir="false" afterPath="$PROJECT_DIR$/ToDoApp/database.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ToDoApp/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/ToDoApp/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ToDoApp/routers/todos.py" beforeDir="false" afterPath="$PROJECT_DIR$/ToDoApp/routers/todos.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ToDoApp/templates/layout.html" beforeDir="false" afterPath="$PROJECT_DIR$/ToDoApp/templates/layout.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/todoapps.db" beforeDir="false" afterPath="$PROJECT_DIR$/todoapps.db" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -48,9 +40,9 @@
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "/Users/kmittal/Documents/FastAPI",
-    "project.structure.last.edited": "SDKs",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0"
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.32988507"
   }
 }]]></component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
