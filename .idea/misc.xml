@@ -3,5 +3,5 @@
   <component name="Black">
     <option name="sdkName" value="Python 3.13 (Project_PincodeLookup)" />
   </component>
-  <component name="ProjectRootManager" version="2" project-jdk-name="Python 3.13 (Project_PincodeLookup)" project-jdk-type="Python SDK" />
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_25" project-jdk-name="Python 3.13 virtualenv at ~/Documents/FastAPI-The-Complete-Course-main/.venv" project-jdk-type="Python SDK" />
 </project>
